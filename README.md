@@ -5,7 +5,7 @@ mbledhje, shumëzim dhe transpozim.
 
 ## Skedarët
 - `matrix_calculator.cpp` - kodi i programit
-- `Grupi35.drawio` - diagrami i rrjedhës (flowchart) i programit
+
 
 ## Si ekzekutohet
 g++ matrix_calculator.cpp -o matrica
